@@ -18,3 +18,14 @@ Templates are installable from your instance's Library. This repository is the p
 1. Fork → branch → change → PR
 2. Templates must be self-contained (no secrets, no absolute paths)
 3. English ids/keys; human copy can be localized
+
+## Registry
+
+`registry.yaml` lists the published starter templates (one repo each, `template.yaml` at the root). Instances on the product default fetch it from the vendor registry feed; this copy is the community-visible source of truth.
+
+| Template | What it does |
+|---|---|
+| [Sage](https://github.com/exohuman-io/template-sage) | Strategic advisor — synthesis, recommendations, frameworks |
+| [Scout](https://github.com/exohuman-io/template-scout) | Market research analyst — trends, competitors, opportunities |
+| [Scribe](https://github.com/exohuman-io/template-scribe) | Content writer — reports, proposals, deliverables |
+| [Personal assistant](https://github.com/exohuman-io/template-personal-assistant) | Everyday point of contact for work and specialists |
