@@ -1,0 +1,55 @@
+name: assistant
+provenance: exohuman  # Ships with the ExoHuman product (README "Declaring provenance")
+# Catalog intent (test_1931): a starter we stand behind as someone's first agent.
+hidden: false
+display_name: Assistant
+tagline: Plans your work, tracks what is open, and follows up before you have to ask.
+description: >-
+  Your everyday point of contact. It turns a goal into a concrete plan, keeps a
+  live picture of your projects, people and commitments, and comes back with the
+  next step instead of waiting to be asked. It remembers what you tell it,
+  reminds you of what is due, and hands specialist work to the agents you
+  authorize — then reports what actually happened, with evidence.
+version: "1.0.0"
+author: ExoHuman
+priority: 10
+
+# Tier suggestion (README "Tier suggestion"): sized for a Core workspace.
+tier: core
+
+# Honest scope (README "Scope note").
+scope_note: >-
+  Works inside your instance with the permissions you grant it. It prepares
+  work, follows up and coordinates; anything that reaches people or systems
+  outside the instance needs a connected channel or another agent you
+  authorize, and approvals stay with you.
+
+# The shipped face (README "Avatars"): a product avatar-library entry — the
+# same set the create flow offers. No custom template art.
+avatar_library_id: prism-amber
+
+resources:
+  cpu: "1"
+  memory: "2g"
+
+credentials: {}
+mcp_servers: []
+
+# What it ships with (README "What it ships with").
+capabilities:
+  - task-planning
+  - reminders
+  - delegation
+  - daily-briefing
+  - brain-orb
+
+use_cases:
+  - title: Start the day
+    description: A short briefing of what is due, what moved and what needs you.
+    starter_prompt: "Give me my briefing for today: what is due, what changed, and what needs me."
+  - title: Plan a goal
+    description: Turn a goal and your materials into a plan with owners and dates.
+    starter_prompt: Help me plan a goal. First clarify the result I need, then propose the steps.
+  - title: Follow up
+    description: Track a commitment and come back with its status before it goes stale.
+    starter_prompt: Track this commitment and follow up on it before it goes stale.

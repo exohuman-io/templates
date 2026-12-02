@@ -1,0 +1,86 @@
+schema_version: 1
+# Official ExoHuman agent templates (EXO-TMPL-001). Every file is pinned by sha256;
+# instances fetch them at one commit SHA and verify each file before use.
+supersedes:
+  - exohuman-io/template-personal-assistant
+  - exohuman-io/template-scribe
+  - exohuman-io/template-scout
+  - exohuman-io/template-sage
+entries:
+  - slug: assistant
+    schema_version: 1
+    version: 1.0.0
+    path: agent-templates/assistant
+    files:
+      - path: template.yaml
+        sha256: ba40813675ec329a82f6e6867cc0e64ab41a8640075f5cef4e366720965e2f39
+        size: 2156
+      - path: AGENTS.md
+        sha256: d10c1153438e9947c0c5fb8f5481043e0391cc183e89e7e7232d65d764d217cd
+        size: 2308
+  - slug: coordinator
+    schema_version: 1
+    version: 1.0.0
+    path: agent-templates/coordinator
+    files:
+      - path: template.yaml
+        sha256: 1ecaf3e9461fac3ae03f542712bcf4ed3469995f4b84c216d2c2c962fbb159d7
+        size: 2028
+      - path: AGENTS.md
+        sha256: c3a0aa681528ab0f51c4002c4b9bf3d701203d73f574d1b8e7aac047fb21d6c2
+        size: 1798
+  - slug: liaison
+    schema_version: 1
+    version: 1.0.0
+    path: agent-templates/liaison
+    files:
+      - path: template.yaml
+        sha256: e3307f54e970eae85261eaf8fd8ccbe70e4147f8a48d5c635b2c8eb568ed9319
+        size: 2043
+      - path: AGENTS.md
+        sha256: fb34683a6561e29a8147de02570a9f3d8fe2514f95db60729cdbb4b9a8842209
+        size: 1566
+  - slug: ops-monitor
+    schema_version: 1
+    version: 1.0.0
+    path: agent-templates/ops-monitor
+    files:
+      - path: template.yaml
+        sha256: 7b4c533380ed6931190485592a1adf07a77f93acdef0ac1b0d30219c88a5ae1d
+        size: 2529
+      - path: AGENTS.md
+        sha256: aa017c18d283603b0804268672028536efe1df98a4591a354a3da039b04f11b9
+        size: 1677
+  - slug: researcher
+    schema_version: 1
+    version: 1.0.0
+    path: agent-templates/researcher
+    files:
+      - path: template.yaml
+        sha256: e84f08ba3f4ce0c2695bbf59017dd5698e7769a5a0888f576af599ae86e45cfa
+        size: 2071
+      - path: AGENTS.md
+        sha256: b5295d84f25a7cc6258ed60ca3b3d3a24237d20ec0467afb8af277971ab0f266
+        size: 1742
+  - slug: web-pilot
+    schema_version: 1
+    version: 1.0.0
+    path: agent-templates/web-pilot
+    files:
+      - path: template.yaml
+        sha256: d27471aff758232136e86b8a144ebe28212819c624293f4779cac9ceb413e1d6
+        size: 2146
+      - path: AGENTS.md
+        sha256: 9998c276450d5bca5de76b7423050a4958dade01382433f2e9b428662b141cbb
+        size: 1692
+  - slug: writer
+    schema_version: 1
+    version: 1.0.0
+    path: agent-templates/writer
+    files:
+      - path: template.yaml
+        sha256: 1508e3bd2f5cfcb162d85dcd0fbc073065e70c0e5bc9a19c81507f023e0f8a1e
+        size: 2080
+      - path: AGENTS.md
+        sha256: 2b8be56bff5de80007b913cb4cc90d03694820df1e34139a9f90b9af01b9db10
+        size: 1693

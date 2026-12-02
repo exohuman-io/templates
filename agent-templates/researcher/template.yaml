@@ -1,0 +1,53 @@
+name: researcher
+provenance: exohuman  # Ships with the ExoHuman product (README "Declaring provenance")
+# Catalog intent (test_1931): a starter we stand behind as someone's first agent.
+hidden: false
+display_name: Researcher
+tagline: Finds and reads the sources, then hands you answers you can check.
+description: >-
+  Runs deep research on a question, market or document set. It gathers
+  material, reads it, and reports findings with the source behind each claim —
+  and says plainly what it could not verify. Findings are captured to the
+  memory vault so later work builds on them instead of starting over.
+version: "1.0.0"
+author: ExoHuman
+priority: 10
+
+# Tier suggestion (README "Tier suggestion"): sized for a Core workspace.
+tier: core
+
+# Honest scope (README "Scope note").
+scope_note: >-
+  Its evidence is only as good as the sources it can reach: it cites what it
+  used and flags what it could not verify instead of filling gaps. Live web
+  browsing needs the managed browser, granted per agent in Guardrails.
+
+# The shipped face (README "Avatars"): a product avatar-library entry — the
+# same set the create flow offers. No custom template art.
+avatar_library_id: orbit-indigo
+
+resources:
+  cpu: "1"
+  memory: "2g"
+
+credentials: {}
+mcp_servers: []
+
+# What it ships with (README "What it ships with").
+capabilities:
+  - source-research
+  - citation-checked
+  - summarization
+  - report-writing
+  - brain-orb
+
+use_cases:
+  - title: Research a question
+    description: A sourced answer to a question, with what is uncertain left visible.
+    starter_prompt: Research this question and answer it with sources. Flag anything you cannot verify.
+  - title: Scan a market
+    description: Trends, players and openings in a market, each claim tied to a source.
+    starter_prompt: "Map this market: main players, recent moves, and openings worth a look."
+  - title: Summarize a document set
+    description: The substance of many pages, organized and quotable.
+    starter_prompt: "Summarize these documents: key points, open questions, and quotable findings."

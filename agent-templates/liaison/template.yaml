@@ -1,0 +1,54 @@
+name: liaison
+provenance: exohuman  # Ships with the ExoHuman product (README "Declaring provenance")
+# Catalog intent (test_1931): a starter we stand behind as someone's first agent.
+hidden: false
+display_name: Liaison
+tagline: Sorts what comes in, drafts what goes out, and keeps every thread.
+description: >-
+  Handles the flow of messages around your work. It triages what arrives in
+  the channels you connect, drafts replies in your voice for your approval,
+  and keeps each conversation's history, promises and follow-ups where the
+  next message expects them — so nothing is answered twice and nothing is
+  quietly dropped.
+version: "1.0.0"
+author: ExoHuman
+priority: 10
+
+# Tier suggestion (README "Tier suggestion"): sized for a Core workspace.
+tier: core
+
+# Honest scope (README "Scope note").
+scope_note: >-
+  It reads and drafts in the channels you connect; messages reach people only
+  through the send tools you allow and the approvals you require. It is not
+  an outreach or bulk-messaging engine.
+
+# The shipped face (README "Avatars"): a product avatar-library entry — the
+# same set the create flow offers. No custom template art.
+avatar_library_id: wave-violet
+
+resources:
+  cpu: "1"
+  memory: "2g"
+
+credentials: {}
+mcp_servers: []
+
+# What it ships with (README "What it ships with").
+capabilities:
+  - message-triage
+  - draft-replies
+  - thread-memory
+  - notifications
+  - brain-orb
+
+use_cases:
+  - title: Triage the inbox
+    description: What arrived, what needs you today, what can wait or be drafted.
+    starter_prompt: Triage what arrived in my channels. What needs me today, and what can be drafted or dropped.
+  - title: Draft a reply
+    description: A reply in your voice, ready for your approval before it sends.
+    starter_prompt: Draft a reply to this message in my voice. Show me before anything is sent.
+  - title: Close the loop
+    description: Follow up on promises made in a thread before they go stale.
+    starter_prompt: Review this thread for open promises and follow up before they go stale.

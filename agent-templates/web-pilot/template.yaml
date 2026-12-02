@@ -1,0 +1,55 @@
+name: web-pilot
+provenance: exohuman  # Ships with the ExoHuman product (README "Declaring provenance")
+# Catalog intent (test_1931): a starter we stand behind as someone's first agent.
+hidden: false
+display_name: Web pilot
+tagline: Works the web in a managed browser — research, forms and fetches, visible while it works.
+description: >-
+  Drives a managed, per-agent browser to do web work: gather research, fill
+  forms, download reports and return with what it fetched. You can watch the
+  session live from the Workspace and take over at any point, so web work is
+  never a black box.
+version: "1.0.0"
+author: ExoHuman
+priority: 10
+
+# Tier suggestion (README "Tier suggestion"): the browser session and the
+# agent run together — sized for a Pro workspace.
+tier: pro
+
+# Honest scope (README "Scope note").
+scope_note: >-
+  Browser access is off until you grant it per agent (Settings → Guardrails →
+  Browser access), and every visit stays inside the instance's domain policy.
+  Sessions are visible and audited. It never handles your passwords or
+  payment details — authentication is done by you or not at all.
+
+# The shipped face (README "Avatars"): a product avatar-library entry — the
+# same set the create flow offers. No custom template art.
+avatar_library_id: aperture-teal
+
+resources:
+  cpu: "2"
+  memory: "4g"
+
+credentials: {}
+mcp_servers: []
+
+# What it ships with (README "What it ships with").
+capabilities:
+  - managed-browser
+  - web-research
+  - form-filling
+  - file-fetching
+  - brain-orb
+
+use_cases:
+  - title: Gather web research
+    description: Open the sources, read them, and return with findings and links.
+    starter_prompt: Research this topic on the web and return findings with the links you used.
+  - title: Fetch a report
+    description: Go where the report lives, download it, and summarize it.
+    starter_prompt: Fetch the latest report from this site and summarize what changed.
+  - title: Fill a form
+    description: Complete a routine web form from data you provide, and show the result.
+    starter_prompt: Fill in this web form from the details I provide, and show me what you submitted.

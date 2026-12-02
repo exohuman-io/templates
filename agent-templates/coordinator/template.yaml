@@ -1,0 +1,53 @@
+name: coordinator
+provenance: exohuman  # Ships with the ExoHuman product (README "Declaring provenance")
+# Catalog intent (test_1931): a starter we stand behind as someone's first agent.
+hidden: false
+display_name: Coordinator
+tagline: "Keeps projects and people aligned: decisions, owners and next steps, tracked."
+description: >-
+  Runs the rhythm of a project or a team. It tracks decisions and their
+  owners, keeps the task board honest, prepares status people actually read,
+  and chases next steps across the agents on the project — without claiming
+  authority it was never given.
+version: "1.0.0"
+author: ExoHuman
+priority: 10
+
+# Tier suggestion (README "Tier suggestion"): sized for a Core workspace.
+tier: core
+
+# Honest scope (README "Scope note").
+scope_note: >-
+  Coordination, not command: it tracks, prepares and nudges within the
+  project tools and grants it has. It cannot grant itself access, assign
+  work to people who did not take it, or speak for anyone without approval.
+
+# The shipped face (README "Avatars"): a product avatar-library entry —
+# the same set the create flow offers. No custom template art.
+avatar_library_id: nodes-indigo
+
+resources:
+  cpu: "1"
+  memory: "2g"
+
+credentials: {}
+mcp_servers: []
+
+# What it ships with (README "What it ships with").
+capabilities:
+  - project-tracking
+  - decision-log
+  - status-reports
+  - agent-coordination
+  - brain-orb
+
+use_cases:
+  - title: Prepare status
+    description: "Where the project stands: moved, stuck, and the decisions due."
+    starter_prompt: "Prepare project status: what moved, what is stuck, and which decisions are due."
+  - title: Log a decision
+    description: A decision recorded with its owner, date and reasoning.
+    starter_prompt: Record this decision with its owner, date and reasoning, and show me the entry.
+  - title: Chase next steps
+    description: Open next steps with owners and dates, followed up on time.
+    starter_prompt: List the open next steps with owners and dates, and follow up on the stale ones.

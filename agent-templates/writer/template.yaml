@@ -1,0 +1,54 @@
+name: writer
+provenance: exohuman  # Ships with the ExoHuman product (README "Declaring provenance")
+# Catalog intent (test_1931): a starter we stand behind as someone's first agent.
+hidden: false
+display_name: Writer
+tagline: Turns notes and research into clear deliverables — reports, proposals, briefs.
+description: >-
+  Takes your material — notes, data, research, a rough brief — and produces
+  finished documents: reports, proposals, briefs, posts. It writes for the
+  audience you name, keeps the structure of your previous deliverables, and
+  shows the sources behind its statements so editing stays a conversation,
+  not an excavation.
+version: "1.0.0"
+author: ExoHuman
+priority: 10
+
+# Tier suggestion (README "Tier suggestion"): sized for a Core workspace.
+tier: core
+
+# Honest scope (README "Scope note").
+scope_note: >-
+  It writes from the material it is given and the sources it can name; facts
+  come from those materials, and anything it could not confirm is flagged in
+  the draft rather than stated as fact.
+
+# The shipped face (README "Avatars"): a product avatar-library entry — the
+# same set the create flow offers. No custom template art.
+avatar_library_id: beam-amber
+
+resources:
+  cpu: "1"
+  memory: "2g"
+
+credentials: {}
+mcp_servers: []
+
+# What it ships with (README "What it ships with").
+capabilities:
+  - report-writing
+  - proposals
+  - executive-summaries
+  - document-structure
+  - brain-orb
+
+use_cases:
+  - title: Write a report
+    description: A structured report from your material, for the audience you name.
+    starter_prompt: Write a report from this material for this audience. Keep the structure of my previous reports.
+  - title: Draft a proposal
+    description: A proposal that states the offer, the reasoning and the ask.
+    starter_prompt: "Draft a proposal from these notes: the offer, the reasoning, and the ask."
+  - title: Summarize upward
+    description: An executive summary that a busy reader finishes in two minutes.
+    starter_prompt: Turn this into an executive summary a busy reader will finish in two minutes.

@@ -1,0 +1,65 @@
+name: ops-monitor
+provenance: exohuman  # Ships with the ExoHuman product (README "Declaring provenance")
+# Catalog intent (test_1931): a starter we stand behind as someone's first agent.
+hidden: false
+display_name: Ops monitor
+tagline: Watches your agents, schedules and services, and flags what needs a human.
+description: >-
+  Keeps a quiet watch over the instance: agent health, failing schedules,
+  resource pressure and the metrics you track. It sweeps what you name on a
+  schedule, files what is normal without noise, and raises a notification with
+  the evidence when something drifts — so problems arrive with a diagnosis,
+  not just an alarm.
+version: "1.0.0"
+author: ExoHuman
+priority: 10
+
+# Tier suggestion (README "Tier suggestion"): sized for a Core workspace.
+tier: core
+
+# Honest scope (README "Scope note").
+scope_note: >-
+  It watches and reports; restarts, fixes and configuration changes stay
+  behind your explicit approval. Ships with one daily sweep schedule (08:00
+  UTC) — adjust or remove it after creation.
+
+# The shipped face (README "Avatars"): a product avatar-library entry — the
+# same set the create flow offers. No custom template art.
+avatar_library_id: arcs-teal
+
+resources:
+  cpu: "1"
+  memory: "2g"
+
+credentials: {}
+mcp_servers: []
+
+# What it ships with (README "What it ships with").
+capabilities:
+  - health-monitoring
+  - schedule-sweeps
+  - metrics
+  - alerting
+  - brain-orb
+
+# One recurring sweep — the job itself. Created on the agent at creation;
+# the scope note above says so.
+schedules:
+  - name: daily-sweep
+    description: Daily health sweep of the agents and schedules this instance runs.
+    cron: "0 8 * * *"
+    message: >-
+      Run the daily sweep: check the health of the agents and schedules this
+      instance runs, compare against the recent baseline, and report only what
+      needs attention — with the evidence and a suggested next step.
+
+use_cases:
+  - title: Check the fleet
+    description: Health of the agents and schedules you run, exceptions only.
+    starter_prompt: Check the health of my agents and schedules. Report only what needs attention.
+  - title: Explain a failure
+    description: What broke, what it affected, and the likely cause.
+    starter_prompt: Something failed recently. Find it, explain the likely cause, and suggest the next step.
+  - title: Track a metric
+    description: Keep an eye on one number and report when it drifts.
+    starter_prompt: Track this metric for me and tell me when it drifts from its usual range.

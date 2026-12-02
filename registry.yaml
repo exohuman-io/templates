@@ -1,18 +1,5 @@
+# Retired 2026-12-02: ExoHuman no longer publishes a template registry.
+# Official templates are in catalog/agent-template.yaml. An empty registry is
+# valid and makes instances that still read this file list no repositories.
 version: 1
-templates:
-  - repo: exohuman-io/template-sage
-    display_name: Sage - Strategic Advisor
-    description: Strategic advisor that synthesizes research and provides actionable recommendations
-    priority: 30
-  - repo: exohuman-io/template-scout
-    display_name: Scout - Market Research Analyst
-    description: Market research specialist that discovers trends, analyzes competitors, and identifies opportunities
-    priority: 25
-  - repo: exohuman-io/template-scribe
-    display_name: Scribe - Content Writer
-    description: Professional content writer that creates reports, proposals, and client deliverables
-    priority: 20
-  - repo: exohuman-io/template-personal-assistant
-    display_name: Personal assistant
-    description: Your everyday point of contact for work, authorized specialists and projects.
-    priority: 15
+templates: []
